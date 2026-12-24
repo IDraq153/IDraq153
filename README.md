@@ -1,43 +1,53 @@
-<!-- ===================== HEADER ===================== -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:00ff9c&height=200&section=header&text=Dario%20Rua&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Systems%20Engineering%20%7C%20Cybersecurity%20%7C%20Networks&descAlignY=58&descSize=18" />
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF9C&center=true&vCenter=true&width=600&lines=%3E+whoami;Cybersecurity+Engineer+%F0%9F%9B%A1%EF%B8%8F;Network+Enthusiast+%7C+CCNA+in+progress+%F0%9F%8C%90;Backend+Developer+%E2%9A%99%EF%B8%8F;Top+10%25+of+my+class" alt="Typing SVG" />
-  </a>
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0e7490,100:00ff9c&height=230&section=header&text=DARIO%20RUA&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Cybersecurity%20%7C%20Networks%20%7C%20Backend&descAlignY=58&descSize=20" />
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/darioruamelendez/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:darioruamelendez@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <img src="https://img.shields.io/badge/Open%20to-Internships-00ff9c?style=for-the-badge" />
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=800&color=00FF9C&center=true&vCenter=true&width=600&lines=%3E+Initializing+system...;%3E+Access+granted+%E2%9C%94;%3E+Systems+Engineering+Student;%3E+Future+Blue+Team+Defender;%3E+Top+10%25+%40+Universidad+de+Lima" />
+
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0e7490?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/darioruamelendez/)
+[![Gmail](https://img.shields.io/badge/GMAIL-020617?style=for-the-badge&logo=gmail&logoColor=00ff9c)](mailto:darioruamelendez@gmail.com)
+![Internships](https://img.shields.io/badge/OPEN_TO-INTERNSHIPS-00ff9c?style=for-the-badge&labelColor=020617)
+
+</div>
 
 ---
 
-## 🧑‍💻 About Me
-
-```bash
-$ cat about_dario.txt
-```
+## 🛰️ `whoami`
 
 ```yaml
 name:        Dario Rua
 role:        Systems Engineering Student @ Universidad de Lima 🇵🇪
-academic:    Décimo Superior (Top 10% of the class) 🎓
-focus:       [Cybersecurity, Computer Networks, Backend Development]
-learning:    [CCNA (Cisco Networking Academy), Offensive Security on AWS, Nginx & APIs]
-looking_for: Pre-professional internship in Cybersecurity / Networks / Backend
-fun_fact:    I also build 3D scenes in Blender and mod games in my free time 🎮
+rank:        Décimo Superior (Top 10%)
+focus:       [ Cybersecurity, Computer Networks, Backend ]
+completed:   [ CCNA 1 - Cisco Networking Academy ]
+learning:    [ Blue Team, AWS, Nginx & APIs ]
+looking_for: Pre-professional internship
+side_quests: 3D scenes in Blender & game dev 🎮
+status:      ONLINE 🟢
 ```
----
 
-<p align="center">
-  <i>"Security is not a product, but a process."</i> — Bruce Schneier
-</p>
+## ⚡ Tech Arsenal
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff9c,50:203a43,100:0f2027&height=100&section=footer" />
-</p>
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=linux,aws,nginx,git,github,js,ts,react,html,css,cs,unity,blender&theme=dark&perline=7" />
+
+</div>
+
+## 📡 System Activity
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=IDraq153&theme=dark&hide_border=true&background=020617&ring=00FF9C&fire=00FF9C&currStreakLabel=00FF9C" />
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=IDraq153&bg_color=020617&color=00ff9c&line=0e7490&point=ffffff&area=true&hide_border=true" />
+
+</div>
+
+<div align="center">
+
+> *"Security is not a product, but a process."* (Bruce Schneier)
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff9c,50:0e7490,100:020617&height=120&section=footer" />
+
+</div>
